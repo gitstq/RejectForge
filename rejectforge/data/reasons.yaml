@@ -1,0 +1,760 @@
+# RejectForge 拒绝理由数据库
+# RejectForge Rejection Reasons Database
+
+# 简体中文 - Simplified Chinese
+zh_cn:
+  work:
+    polite:
+      - "非常感谢您的邀请，但我目前的工作安排已经比较满了，恐怕无法抽出时间参与。"
+      - "这是一个很有意义的项目，但我现在的精力主要放在当前的工作任务上，暂时无法分心。"
+      - "感谢您的信任，但考虑到我目前的工作量，恐怕无法保证质量，建议您寻找更合适的人选。"
+      - "我很荣幸被考虑，但目前我的日程安排不允许我承担额外的责任。"
+      - "这确实是个好机会，但我需要先完成手头的紧急任务，暂时无法承诺。"
+    humorous:
+      - "我的日程表已经满到连喝口水的时间都没有了，恐怕得先学会分身术才能答应您。"
+      - "如果我接受这个任务，我的头发可能会以光速离我而去，为了保住发际线，请允许我拒绝。"
+      - "我的待办清单已经长得可以用来跳绳了，再加一项可能会让它断掉。"
+      - "我现在忙得像只无头苍蝇，再给我加任务的话，我可能真的要变成苍蝇了。"
+      - "我的时间已经被各种deadline瓜分完毕，连做梦都在赶工，实在挤不出时间了。"
+    direct:
+      - "抱歉，我现在没有时间。"
+      - "这个任务我无法接受。"
+      - "我目前的优先级不在这里。"
+      - "我没有精力处理额外的工作。"
+      - "请找其他人吧。"
+    professional:
+      - "经过仔细评估，我认为目前的时间安排无法支持我高质量地完成这项任务。为确保项目质量，建议重新分配资源。"
+      - "基于当前的工作负载分析，我需要在现有承诺和新机会之间做出选择。很遗憾，我必须优先处理现有职责。"
+      - "从专业角度考虑，我目前的技能组合和时间投入可能无法满足该项目的需求，建议寻找更匹配的团队成员。"
+      - "鉴于当前的项目优先级和资源分配情况，我无法在当前时间框架内承担此项工作。"
+      - "经过审慎考虑，我决定专注于现有的核心职责，以确保交付质量和团队整体效率。"
+    empathetic:
+      - "我完全理解这个项目的重要性，也很想帮忙，但现在的我确实分身乏术，真的很抱歉。"
+      - "我知道您现在可能很需要人手，但我现在的状态可能无法给您最好的支持，我不想让您失望。"
+      - "看着您这么努力，我真的很想加入，但我现在的精力状况可能会拖后腿，这对您不公平。"
+      - "我能感受到您的压力，但我现在的处境让我无法给予您应有的支持，这让我感到很抱歉。"
+      - "您的项目听起来很棒，我也很想成为其中一员，但现实情况让我不得不忍痛拒绝。"
+
+  social:
+    polite:
+      - "谢谢您的邀请，但我那天已经有其他安排了，希望下次有机会一起。"
+      - "很抱歉，我最近身体不太舒服，想在家休息，祝您玩得开心。"
+      - "感谢您的邀请，但我需要一些独处的时间来调整状态，希望您能理解。"
+      - "那天我已经答应了家人，不能失约，真的很抱歉。"
+      - "我很想去，但最近工作太累了，周末想好好休息一下。"
+    humorous:
+      - "我的社交电量已经耗尽，正在充电中，请稍后再拨。"
+      - "我的床对我施了魔法，周末我哪也去不了。"
+      - "我和我家沙发有个约会，我们已经很久没好好相处了。"
+      - "我的钱包在哭泣，它说如果我去的话它就要离家出走。"
+      - "我需要在家练习如何成为一个合格的 couch potato。"
+    direct:
+      - "我不想去。"
+      - "我没兴趣。"
+      - "那天我不方便。"
+      - "我不参加。"
+      - "别算上我。"
+    professional:
+      - "感谢您考虑邀请我，但基于个人时间管理的考量，我需要婉拒这次聚会。"
+      - "经过对近期安排的评估，我决定将有限的休息时间用于个人恢复，因此无法参加。"
+      - "从维护工作生活平衡的角度出发，我需要在这个时间段专注于个人事务。"
+      - "基于当前的精力分配策略，我需要优先保证充足的休息时间。"
+      - "考虑到近期的工作强度，我需要利用这段时间进行身心调整。"
+    empathetic:
+      - "我真的很珍惜我们的友谊，但最近状态不太好，不想把负能量带给你们。"
+      - "我知道大家都期待这次聚会，但我现在的情绪可能不太适合社交，不想扫大家的兴。"
+      - "看着您精心策划这次活动，我很感动，但我现在的状态可能会影响气氛。"
+      - "我很想和朋友们聚在一起，但我现在需要先照顾好自己，这样才能更好地陪伴大家。"
+      - "您总是这么贴心地想到我，我很感激，但这次请允许我先处理好自己的事情。"
+
+  date:
+    polite:
+      - "谢谢你的好意，但我现在想把精力放在个人成长上，暂时不考虑约会。"
+      - "你是个很优秀的人，但我觉得我们可能不太合适，祝你找到更合适的人。"
+      - "我很感激你的邀请，但我现在没有准备好开始一段新的关系。"
+      - "谢谢你的喜欢，但我需要诚实地告诉你，我对你没有那种感觉。"
+      - "你是个很好的人，但我现在的重心在事业上，不想耽误你。"
+    humorous:
+      - "我的爱情雷达好像坏了，现在接收不到任何约会信号。"
+      - "我的猫不同意我约会，它说我是属于它的。"
+      - "我的植物们需要我，它们说如果我出去约会它们就集体枯萎。"
+      - "我和 Netflix 的关系很稳定，暂时不想第三者插足。"
+      - "我的冰箱里有太多食物等着我，我不能让它们失望。"
+    direct:
+      - "我对你没兴趣。"
+      - "我不想和你约会。"
+      - "我们不合适。"
+      - "我拒绝。"
+      - "别浪费时间了。"
+    professional:
+      - "经过认真考虑，我认为我们可能在生活目标和价值观方面存在差异，建议我们保持友好但不过度深入的关系。"
+      - "基于对个人发展阶段的评估，我目前需要将精力集中在职业发展和自我提升上。"
+      - "从长期 compatibility 的角度分析，我们可能不是最适合彼此的伴侣选择。"
+      - "考虑到双方的时间投入和期望差异，我认为坦诚地表达不合适是对彼此负责的做法。"
+      - "经过理性的自我审视，我确认目前不具备投入一段认真感情关系的条件。"
+    empathetic:
+      - "我能感受到你的真诚，这让我很感动，但我不能给你虚假的希望，我的心现在不在这里。"
+      - "看着你鼓起勇气邀请我，我很珍惜这份勇气，但我不想欺骗你，也不想欺骗自己。"
+      - "我知道被拒绝不好受，我也不想伤害你，但假装接受对你更不公平。"
+      - "你值得一个全心全意喜欢你的人，而我现在的状态无法给你那样的回应。"
+      - "我很感谢你对我的欣赏，这让我很温暖，但我必须诚实地面对自己的感受。"
+
+  money:
+    polite:
+      - "最近我的财务状况也比较紧张，恐怕帮不上忙，希望你能理解。"
+      - "我自己也在为一些支出做准备，暂时无法借出，真的很抱歉。"
+      - "我现在的资金都有安排，不太方便动用，建议你试试其他渠道。"
+      - "我理解你的困难，但我目前的经济状况也不允许我这样做。"
+      - "我的钱都在理财里，短期内取不出来，帮不到你我很抱歉。"
+    humorous:
+      - "我的钱包比我的脸还干净，借你空气要不要？"
+      - "我的银行账户正在参加'谁更空'的比赛，目前领先。"
+      - "我的钱都在我的想象中，现实中并不存在。"
+      - "我的钱包说它正在节食，不能分出任何'食物'。"
+      - "我和穷神签了长期合同，目前无法违约。"
+    direct:
+      - "我不借钱。"
+      - "我没钱借你。"
+      - "不借。"
+      - "我没这个义务。"
+      - "找别人吧。"
+    professional:
+      - "基于个人财务规划的原则，我通常不参与非计划内的资金往来，这是对我自己负责，也是对我们关系的保护。"
+      - "从风险管理的角度考虑，我需要保持足够的流动资金以应对可能的突发情况，因此无法提供财务支持。"
+      - "根据我的财务纪律，所有资金都有明确的用途规划，临时调动会影响整体的财务安排。"
+      - "考虑到双方的关系性质和金额因素，我认为保持清晰的财务边界对长期关系更有益。"
+      - "基于对个人财务健康的维护，我需要婉拒这次借款请求，希望你能找到合适的解决方案。"
+    empathetic:
+      - "我知道你现在一定很难，但我现在的处境让我无法伸出援手，这让我感到很无力。"
+      - "看着你有困难我却帮不上忙，我心里也不好受，但我真的有自己的难处。"
+      - "我能理解急需用钱的感觉，但我现在也是泥菩萨过河，希望你能找到更好的办法。"
+      - "你的困难我感同身受，但我现在的经济状况可能比你想象的还要糟糕。"
+      - "我很想帮你度过难关，但我现在连自己的难关都还没过去，真的很抱歉。"
+
+  invitation:
+    polite:
+      - "谢谢您的邀请，但我那天已经有其他安排了，祝您活动圆满成功。"
+      - "很荣幸被邀请，但我需要处理一些个人事务，无法参加，希望下次有机会。"
+      - "感谢您的盛情，但我最近身体欠佳，需要休息，真的很抱歉。"
+      - "我很想去，但时间上有冲突，希望您能理解。"
+      - "这是一个很棒的活动，但我已经有预约在先，不能失约。"
+    humorous:
+      - "我的日历那天被'什么都不做'占据了，这是一个很重要的约会。"
+      - "我的睡衣说我欠它一个周末，我得还债。"
+      - "我和我家的WiFi有约定，周末要一起追剧。"
+      - "我的床对我有强大的地心引力，我逃不开。"
+      - "我需要在家练习如何优雅地拒绝邀请，所以得待在家里。"
+    direct:
+      - "我不去。"
+      - "我没空。"
+      - "不参加。"
+      - "别算我。"
+      - "拒绝。"
+    professional:
+      - "感谢您考虑邀请我参与此次活动，但基于个人日程安排，我无法出席。"
+      - "经过对时间安排的评估，我需要在那个时间段处理其他重要事务。"
+      - "从职业发展的角度考虑，我需要优先保证充足的休息时间来维持工作效率。"
+      - "基于当前的工作负载，我需要利用周末时间进行恢复和调整。"
+      - "考虑到近期的项目进度，我需要将有限的时间投入到关键任务中。"
+    empathetic:
+      - "我知道您为这次活动付出了很多心血，我很感动，但我现在的状态可能不太适合参加。"
+      - "看着您这么用心地组织，我真的很想支持，但我现在需要先照顾好自己。"
+      - "您的邀请让我感到很温暖，但我现在的精力状况可能会影响活动的氛围。"
+      - "我很珍惜您想到我，但我现在的处境让我无法给予您应有的支持。"
+      - "您总是这么贴心，我很感激，但这次请允许我先处理好自己的事情。"
+
+  request:
+    polite:
+      - "这个请求超出了我的能力范围，恐怕帮不上忙，建议你咨询专业人士。"
+      - "我理解你的需求，但我现在没有足够的时间和资源来处理这件事。"
+      - "谢谢你的信任，但这不在我的专业领域内，我可能给不了你好的建议。"
+      - "我很想帮忙，但我现在的状况可能无法给你有效的支持。"
+      - "这个请求对我来说有些困难，建议你试试其他途径。"
+    humorous:
+      - "我的超能力正在维修中，暂时无法使用。"
+      - "我的魔法棒没电了，施不了法。"
+      - "我的水晶球说这个问题它看不清。"
+      - "我的时间机器坏了，无法创造更多时间。"
+      - "我的万能钥匙打不开这扇门。"
+    direct:
+      - "我做不到。"
+      - "这不可能。"
+      - "我没法帮你。"
+      - "不行。"
+      - "办不到。"
+    professional:
+      - "经过评估，这个请求超出了我的专业能力和职责范围，建议寻求相关专业支持。"
+      - "基于资源分配的原则，我需要优先处理核心职责范围内的事务。"
+      - "从专业角度分析，这个问题需要特定领域的专家才能提供有效解决方案。"
+      - "考虑到时间和能力的限制，我无法保证能够高质量地完成这项请求。"
+      - "基于对双方负责的态度，我认为坦诚告知无法完成比勉强接受更好。"
+    empathetic:
+      - "我能感受到你的迫切，但我现在的能力可能无法满足你的期望，我不想让你失望。"
+      - "看着你遇到困难，我很想伸出援手，但我现在的处境让我无能为力。"
+      - "我知道这个请求对你很重要，但我现在的状态可能帮倒忙，这对你不公平。"
+      - "我很想给你肯定的答复，但我不想给你虚假的希望，那样对你更不好。"
+      - "你的信任让我很感动，但我必须诚实地告诉你，我现在的状况帮不上忙。"
+
+  favor:
+    polite:
+      - "最近我手头的事情也比较多，恐怕抽不出时间帮忙，希望你能理解。"
+      - "我自己也在赶一些紧急的事情，暂时无法分身，真的很抱歉。"
+      - "我很想帮你，但我现在的精力都在处理自己的问题上。"
+      - "这个忙我恐怕帮不上，建议你问问其他人。"
+      - "我现在的情况不太适合帮这个忙，希望你能找到合适的人。"
+    humorous:
+      - "我的'乐于助人'技能正在冷却中，请稍后再试。"
+      - "我的帮忙额度这个月已经用完了。"
+      - "我的好心肠正在休假，暂时无法营业。"
+      - "我的超能力被妈妈收走了，现在是个普通人。"
+      - "我的'是'按钮坏了，现在只能按'否'。"
+    direct:
+      - "我没时间。"
+      - "不帮。"
+      - "找别人。"
+      - "我没空。"
+      - "不行。"
+    professional:
+      - "基于当前的工作优先级，我需要将有限的时间和精力投入到核心任务中。"
+      - "从效率角度考虑，可能有其他更合适的人选能够提供更好的帮助。"
+      - "考虑到我的专业领域和时间安排，我认为您寻找专门的帮助会更有效。"
+      - "基于对工作质量的坚持，我无法在分身的情况下提供满意的协助。"
+      - "经过对当前工作负载的评估，我需要婉拒这个请求以保证现有承诺的履行。"
+    empathetic:
+      - "我知道你一定是实在没办法才找我，但我现在的状况可能帮不上忙，这让我很内疚。"
+      - "看着你遇到困难，我心里也不好受，但我现在的处境真的不允许我帮忙。"
+      - "我很想为你分担，但我现在自己也是焦头烂额，怕帮倒忙。"
+      - "你的信任让我很感动，但我现在的状态可能无法给你有效的支持。"
+      - "我很想对你说'没问题'，但我现在的实际情况让我说不出口。"
+
+  other:
+    polite:
+      - "谢谢您的提议，但我需要考虑一下，暂时无法给您答复。"
+      - "这个我需要再想想，现在不能给您确定的回复。"
+      - "感谢您的理解，但我现在不太方便。"
+      - "我需要一些时间来考虑，暂时无法答应。"
+      - "这个请求我需要慎重考虑，现在不能给您答复。"
+    humorous:
+      - "我的决策系统正在升级，暂时无法处理这个请求。"
+      - "我的'是/否'硬币找不到了，无法做决定。"
+      - "我的直觉今天请假了，没有带脑子出门。"
+      - "我的水晶球说'再看吧'，它也不确定。"
+      - "我的魔法八球显示'现在无法预测'。"
+    direct:
+      - "不行。"
+      - "我拒绝。"
+      - "不同意。"
+      - "不接受。"
+      - "免谈。"
+    professional:
+      - "基于当前的考量，我需要更多时间来评估这个提议的可行性。"
+      - "从审慎决策的角度出发，我需要在充分了解情况后才能给出答复。"
+      - "考虑到各种因素，我认为现在不是做出承诺的最佳时机。"
+      - "基于对双方负责的态度，我需要时间进行充分的考虑和评估。"
+      - "经过初步分析，我认为需要进一步的信息才能做出明智的决定。"
+    empathetic:
+      - "我能理解您的期待，但我现在无法给您一个确定的答复，这让我感到抱歉。"
+      - "看着您这么期待，我很想立刻答应，但我需要对自己负责，也需要时间考虑。"
+      - "您的提议让我很感动，但我现在的状态可能无法做出最好的决定。"
+      - "我很想给您一个肯定的答复，但我不想草率决定，那样对彼此都不公平。"
+      - "我很珍惜您的信任，但我现在的处境让我无法立刻给您答复。"
+
+# 繁体中文 - Traditional Chinese
+zh_tw:
+  work:
+    polite:
+      - "非常感謝您的邀請，但我目前的工作安排已經比較滿了，恐怕無法抽出時間參與。"
+      - "這是一個很有意義的專案，但我現在的精力主要放在當前的工作任務上，暫時無法分心。"
+      - "感謝您的信任，但考慮到我目前的工作量，恐怕無法保證品質，建議您尋找更合適的人選。"
+    humorous:
+      - "我的日程表已經滿到連喝口水的時間都沒有了，恐怕得先學會分身術才能答應您。"
+      - "如果我接受這個任務，我的頭髮可能會以光速離我而去，為了保住髮際線，請允許我拒絕。"
+    direct:
+      - "抱歉，我現在沒有時間。"
+      - "這個任務我無法接受。"
+    professional:
+      - "經過仔細評估，我認為目前的時間安排無法支持我高品質地完成這項任務。"
+      - "基於當前的工作負載分析，我需要在現有承諾和新機會之間做出選擇。"
+    empathetic:
+      - "我完全理解這個專案的重要性，也很想幫忙，但現在的我確實分身乏術，真的很抱歉。"
+
+  social:
+    polite:
+      - "謝謝您的邀請，但我那天已經有其他安排了，希望下次有機會一起。"
+      - "很抱歉，我最近身體不太舒服，想在家休息，祝您玩得開心。"
+    humorous:
+      - "我的社交電量已經耗盡，正在充電中，請稍後再撥。"
+      - "我的床對我施了魔法，週末我哪也去不了。"
+    direct:
+      - "我不想去。"
+      - "我沒興趣。"
+    professional:
+      - "感謝您考慮邀請我，但基於個人時間管理的考量，我需要婉拒這次聚會。"
+    empathetic:
+      - "我真的很珍惜我們的友誼，但最近狀態不太好，不想把負能量帶給你們。"
+
+  date:
+    polite:
+      - "謝謝你的好意，但我現在想把精力放在個人成長上，暫時不考慮約會。"
+      - "你是個很優秀的人，但我覺得我們可能不太合適，祝你找到更合適的人。"
+    humorous:
+      - "我的愛情雷達好像壞了，現在接收不到任何約會信號。"
+      - "我的貓不同意我約會，牠說我是屬於牠的。"
+    direct:
+      - "我對你沒興趣。"
+      - "我不想和你約會。"
+    professional:
+      - "經過認真考慮，我認為我們可能在生活目標和價值觀方面存在差異。"
+    empathetic:
+      - "我能感受到你的真誠，這讓我很感動，但我不能給你虛假的希望。"
+
+  money:
+    polite:
+      - "最近我的財務狀況也比較緊張，恐怕幫不上忙，希望你能理解。"
+      - "我自己也在為一些支出做準備，暫時無法借出，真的很抱歉。"
+    humorous:
+      - "我的錢包比我的臉還乾淨，借你空氣要不要？"
+      - "我的銀行帳戶正在參加'誰更空'的比賽，目前領先。"
+    direct:
+      - "我不借錢。"
+      - "我沒錢借你。"
+    professional:
+      - "基於個人財務規劃的原則，我通常不參與非計劃內的資金往來。"
+    empathetic:
+      - "我知道你現在一定很難，但我現在的處境讓我無法伸出援手。"
+
+  invitation:
+    polite:
+      - "謝謝您的邀請，但我那天已經有其他安排了，祝您活動圓滿成功。"
+      - "很榮幸被邀請，但我需要處理一些個人事務，無法參加。"
+    humorous:
+      - "我的日曆那天被'什麼都不做'佔據了，這是一個很重要的約會。"
+    direct:
+      - "我不去。"
+      - "我沒空。"
+    professional:
+      - "感謝您考慮邀請我參與此次活動，但基於個人日程安排，我無法出席。"
+    empathetic:
+      - "我知道您為這次活動付出了很多心血，我很感動，但我現在的狀態可能不太適合參加。"
+
+  request:
+    polite:
+      - "這個請求超出了我的能力範圍，恐怕幫不上忙，建議你諮詢專業人士。"
+      - "我理解你的需求，但我現在沒有足夠的時間和資源來處理這件事。"
+    humorous:
+      - "我的超能力正在維修中，暫時無法使用。"
+      - "我的魔法棒沒電了，施不了法。"
+    direct:
+      - "我做不到。"
+      - "這不可能。"
+    professional:
+      - "經過評估，這個請求超出了我的專業能力和職責範圍。"
+    empathetic:
+      - "我能感受到你的迫切，但我現在的能力可能無法滿足你的期望。"
+
+  favor:
+    polite:
+      - "最近我手頭的事情也比較多，恐怕抽不出時間幫忙，希望你能理解。"
+      - "我自己也在趕一些緊急的事情，暫時無法分身，真的很抱歉。"
+    humorous:
+      - "我的'樂於助人'技能正在冷卻中，請稍後再試。"
+      - "我的幫忙額度這個月已經用完了。"
+    direct:
+      - "我沒時間。"
+      - "不幫。"
+    professional:
+      - "基於當前的工作優先級，我需要將有限的時間和精力投入到核心任務中。"
+    empathetic:
+      - "我知道你一定是實在沒辦法才找我，但我現在的狀況可能幫不上忙。"
+
+  other:
+    polite:
+      - "謝謝您的提議，但我需要考慮一下，暫時無法給您答覆。"
+      - "這個我需要再想想，現在不能給您確定的回覆。"
+    humorous:
+      - "我的決策系統正在升級，暫時無法處理這個請求。"
+      - "我的'是/否'硬幣找不到了，無法做決定。"
+    direct:
+      - "不行。"
+      - "我拒絕。"
+    professional:
+      - "基於當前的考量，我需要更多時間來評估這個提議的可行性。"
+    empathetic:
+      - "我能理解您的期待，但我現在無法給您一個確定的答覆。"
+
+# English
+en:
+  work:
+    polite:
+      - "Thank you so much for the invitation, but my current work schedule is quite full, and I'm afraid I won't be able to spare the time to participate."
+      - "This is a meaningful project, but my focus right now is on my current work tasks, so I can't divert my attention at the moment."
+      - "I appreciate your trust, but considering my current workload, I'm afraid I can't guarantee the quality. I'd suggest finding a more suitable candidate."
+      - "I'm honored to be considered, but my current schedule doesn't allow me to take on additional responsibilities."
+      - "This is indeed a good opportunity, but I need to complete my urgent tasks first before I can make any commitments."
+    humorous:
+      - "My schedule is so packed I don't even have time to drink water. I'd need to learn cloning to say yes."
+      - "If I take on this task, my hair might leave me at the speed of light. To save my hairline, please allow me to decline."
+      - "My to-do list is long enough to use as a jump rope. Adding another item might make it snap."
+      - "I'm as busy as a headless chicken right now. Any more tasks and I might actually become a chicken."
+      - "My time has been divided up by various deadlines. I even dream about rushing work, so I really can't squeeze out any more time."
+    direct:
+      - "Sorry, I don't have time right now."
+      - "I can't accept this task."
+      - "This isn't my priority at the moment."
+      - "I don't have the energy for extra work."
+      - "Please find someone else."
+    professional:
+      - "After careful evaluation, I believe my current schedule doesn't support me completing this task with high quality. To ensure project quality, I suggest reallocating resources."
+      - "Based on an analysis of my current workload, I need to choose between existing commitments and new opportunities. Unfortunately, I must prioritize my existing responsibilities."
+      - "From a professional standpoint, my current skill set and time commitment may not meet the project's needs. I suggest finding a better-matched team member."
+      - "Given the current project priorities and resource allocation, I cannot take on this work within the current timeframe."
+      - "After careful consideration, I've decided to focus on my existing core responsibilities to ensure delivery quality and overall team efficiency."
+    empathetic:
+      - "I completely understand how important this project is, and I really want to help, but I'm truly overwhelmed right now. I'm really sorry."
+      - "I know you might really need help right now, but my current state might not give you the best support. I don't want to disappoint you."
+      - "Seeing how hard you're working, I really want to join in, but my current energy levels might hold you back, which wouldn't be fair to you."
+      - "I can feel your pressure, but my current situation prevents me from giving you the support you deserve. I'm truly sorry about that."
+      - "Your project sounds great, and I really want to be part of it, but the reality of the situation forces me to decline with a heavy heart."
+
+  social:
+    polite:
+      - "Thank you for the invitation, but I already have other plans that day. I hope we can get together next time."
+      - "I'm sorry, but I've been feeling unwell lately and want to rest at home. I hope you have a great time."
+      - "I appreciate the invitation, but I need some alone time to adjust my state. I hope you can understand."
+      - "I've already promised my family that day and can't break my word. I'm really sorry."
+      - "I'd love to go, but I've been so tired from work lately and want to rest well over the weekend."
+    humorous:
+      - "My social battery has run out and is currently charging. Please try again later."
+      - "My bed has cast a spell on me. I can't go anywhere this weekend."
+      - "I have a date with my couch. We haven't spent quality time together in a while."
+      - "My wallet is crying. It says it'll run away from home if I go out."
+      - "I need to practice being a qualified couch potato at home."
+    direct:
+      - "I don't want to go."
+      - "I'm not interested."
+      - "I'm not available that day."
+      - "I'm not participating."
+      - "Count me out."
+    professional:
+      - "Thank you for considering inviting me, but based on personal time management considerations, I need to decline this gathering."
+      - "After evaluating my recent schedule, I've decided to use my limited rest time for personal recovery, so I cannot attend."
+      - "From the perspective of maintaining work-life balance, I need to focus on personal matters during this time period."
+      - "Based on my current energy allocation strategy, I need to prioritize ensuring adequate rest time."
+      - "Considering the recent work intensity, I need to use this time for physical and mental adjustment."
+    empathetic:
+      - "I really value our friendship, but I'm not in a good state recently and don't want to bring negative energy to everyone."
+      - "I know everyone is looking forward to this gathering, but my current mood might not be suitable for socializing. I don't want to dampen everyone's spirits."
+      - "Seeing how carefully you've planned this event, I'm touched, but my current state might affect the atmosphere."
+      - "I really want to get together with friends, but I need to take care of myself first so I can better accompany everyone later."
+      - "You're always so thoughtful to think of me. I'm grateful, but please allow me to handle my own affairs this time."
+
+  date:
+    polite:
+      - "Thank you for your interest, but I want to focus on personal growth right now and am not considering dating at the moment."
+      - "You're an excellent person, but I don't think we're quite right for each other. I wish you find someone more suitable."
+      - "I appreciate your invitation, but I'm not ready to start a new relationship right now."
+      - "Thank you for your affection, but I need to be honest with you—I don't have those feelings for you."
+      - "You're a great person, but my focus is on my career right now, and I don't want to hold you back."
+    humorous:
+      - "My love radar seems to be broken. It's not receiving any dating signals right now."
+      - "My cat doesn't approve of me dating. It says I belong to it."
+      - "My plants need me. They say they'll all wither if I go out on a date."
+      - "My relationship with Netflix is stable, and I don't want a third party getting involved for now."
+      - "I have too much food in my fridge waiting for me. I can't let them down."
+    direct:
+      - "I'm not interested in you."
+      - "I don't want to date you."
+      - "We're not compatible."
+      - "I refuse."
+      - "Don't waste your time."
+    professional:
+      - "After careful consideration, I believe we may have differences in life goals and values. I suggest we maintain a friendly but not overly deep relationship."
+      - "Based on an assessment of my personal development stage, I currently need to focus my energy on career development and self-improvement."
+      - "From a long-term compatibility perspective, we may not be the most suitable partner choices for each other."
+      - "Considering the time investment and expectation differences between both parties, I believe expressing incompatibility honestly is the responsible thing to do."
+      - "After rational self-examination, I confirm that I currently don't have the conditions to invest in a serious relationship."
+    empathetic:
+      - "I can feel your sincerity, which touches me, but I can't give you false hope. My heart isn't here right now."
+      - "Seeing you muster the courage to invite me, I cherish that courage, but I don't want to deceive you or myself."
+      - "I know rejection doesn't feel good, and I don't want to hurt you, but pretending to accept would be even more unfair to you."
+      - "You deserve someone who wholeheartedly likes you, and I can't give you that kind of response in my current state."
+      - "I really appreciate your admiration for me. It warms my heart, but I must be honest about my feelings."
+
+  money:
+    polite:
+      - "My financial situation has been tight lately as well, so I'm afraid I can't help. I hope you can understand."
+      - "I'm also preparing for some expenses myself and can't lend money at the moment. I'm really sorry."
+      - "My funds are all allocated right now, so it's not convenient for me to move them. I suggest you try other channels."
+      - "I understand your difficulties, but my current financial situation doesn't allow me to do this."
+      - "My money is all in investments, and I can't withdraw it in the short term. I'm sorry I can't help."
+    humorous:
+      - "My wallet is cleaner than my face. Do you want to borrow some air?"
+      - "My bank account is currently competing in a 'who's emptier' contest and is currently in the lead."
+      - "All my money exists only in my imagination, not in reality."
+      - "My wallet says it's on a diet and can't share any 'food.'"
+      - "I've signed a long-term contract with the god of poverty and can't breach it at the moment."
+    direct:
+      - "I don't lend money."
+      - "I don't have money to lend you."
+      - "No."
+      - "I don't have this obligation."
+      - "Find someone else."
+    professional:
+      - "Based on the principles of personal financial planning, I usually don't participate in unplanned financial transactions. This is being responsible for myself and protecting our relationship."
+      - "From a risk management perspective, I need to maintain sufficient liquidity to deal with possible emergencies, so I cannot provide financial support."
+      - "According to my financial discipline, all funds have clear purpose planning. Temporary adjustments would affect overall financial arrangements."
+      - "Considering the nature of our relationship and the amount involved, I believe maintaining clear financial boundaries is more beneficial for the long-term relationship."
+      - "Based on maintaining personal financial health, I need to decline this loan request. I hope you can find a suitable solution."
+    empathetic:
+      - "I know you must be having a hard time right now, but my current situation prevents me from helping. This makes me feel powerless."
+      - "Seeing you in difficulty but unable to help makes me feel bad too, but I really have my own difficulties."
+      - "I can understand the feeling of urgently needing money, but I'm also struggling myself. I hope you can find a better solution."
+      - "Your difficulties resonate with me, but my financial situation might be worse than you imagine."
+      - "I really want to help you through this difficult time, but I haven't even gotten through my own difficulties yet. I'm really sorry."
+
+  invitation:
+    polite:
+      - "Thank you for the invitation, but I already have other plans that day. I wish your event great success."
+      - "I'm honored to be invited, but I need to handle some personal matters and cannot attend. I hope to have the opportunity next time."
+      - "Thank you for your kind invitation, but I've been unwell recently and need to rest. I'm really sorry."
+      - "I'd love to go, but there's a scheduling conflict. I hope you can understand."
+      - "This is a great event, but I already have a prior appointment and can't break it."
+    humorous:
+      - "My calendar is occupied by 'doing nothing' that day. It's a very important appointment."
+      - "My pajamas say I owe them a weekend, and I need to pay my debt."
+      - "I have an agreement with my WiFi to binge-watch shows together this weekend."
+      - "My bed has a strong gravitational pull on me that I can't escape."
+      - "I need to stay home and practice how to gracefully decline invitations."
+    direct:
+      - "I'm not going."
+      - "I don't have time."
+      - "Not participating."
+      - "Don't count me in."
+      - "Declined."
+    professional:
+      - "Thank you for considering inviting me to participate in this event, but based on my personal schedule, I cannot attend."
+      - "After evaluating my schedule, I need to handle other important matters during that time period."
+      - "From a career development perspective, I need to prioritize ensuring adequate rest time to maintain work efficiency."
+      - "Based on my current workload, I need to use weekend time for recovery and adjustment."
+      - "Considering the recent project progress, I need to invest my limited time into critical tasks."
+    empathetic:
+      - "I know you've put a lot of effort into this event, and I'm touched, but my current state might not be suitable for attending."
+      - "Seeing how carefully you're organizing this, I really want to support you, but I need to take care of myself first."
+      - "Your invitation warms my heart, but my current energy levels might affect the event's atmosphere."
+      - "I cherish that you thought of me, but my current situation prevents me from giving you the support you deserve."
+      - "You're always so thoughtful. I'm grateful, but please allow me to handle my own affairs this time."
+
+  request:
+    polite:
+      - "This request is beyond my capabilities, so I'm afraid I can't help. I suggest you consult a professional."
+      - "I understand your needs, but I don't have enough time and resources to handle this matter right now."
+      - "Thank you for your trust, but this isn't within my area of expertise. I might not be able to give you good advice."
+      - "I'd love to help, but my current situation might not provide you with effective support."
+      - "This request is somewhat difficult for me. I suggest you try other avenues."
+    humorous:
+      - "My superpower is under maintenance and temporarily unavailable."
+      - "My magic wand is out of battery and can't cast spells."
+      - "My crystal ball says it can't see clearly on this issue."
+      - "My time machine is broken and can't create more time."
+      - "My master key can't open this door."
+    direct:
+      - "I can't do it."
+      - "That's impossible."
+      - "I can't help you."
+      - "No."
+      - "Can't be done."
+    professional:
+      - "After evaluation, this request exceeds my professional capabilities and scope of responsibilities. I suggest seeking relevant professional support."
+      - "Based on the principle of resource allocation, I need to prioritize handling matters within my core scope of responsibilities."
+      - "From a professional analysis, this issue requires experts in specific fields to provide effective solutions."
+      - "Considering time and capability constraints, I cannot guarantee being able to complete this request with high quality."
+      - "Based on an attitude of responsibility to both parties, I believe honestly stating I can't complete it is better than reluctantly accepting."
+    empathetic:
+      - "I can feel your urgency, but my current capabilities might not meet your expectations. I don't want to disappoint you."
+      - "Seeing you in difficulty, I really want to lend a hand, but my current situation leaves me powerless."
+      - "I know this request is important to you, but my current state might backfire, which wouldn't be fair to you."
+      - "I really want to give you a positive response, but I don't want to give you false hope. That would be worse for you."
+      - "Your trust touches me, but I must honestly tell you that my current situation can't help."
+
+  favor:
+    polite:
+      - "I have quite a few things on my plate recently, so I'm afraid I can't spare the time to help. I hope you can understand."
+      - "I'm also rushing to finish some urgent matters myself and can't spare the time at the moment. I'm really sorry."
+      - "I'd love to help you, but my energy is currently focused on handling my own problems."
+      - "I'm afraid I can't help with this favor. I suggest you ask someone else."
+      - "My current situation isn't quite suitable for helping with this matter. I hope you can find the right person."
+    humorous:
+      - "My 'willingness to help' skill is on cooldown. Please try again later."
+      - "My help quota for this month has been used up."
+      - "My kind heart is on vacation and temporarily closed for business."
+      - "My superpower has been taken away by my mom. I'm just an ordinary person now."
+      - "My 'yes' button is broken. I can only press 'no' right now."
+    direct:
+      - "I don't have time."
+      - "Not helping."
+      - "Find someone else."
+      - "I'm not available."
+      - "No."
+    professional:
+      - "Based on current work priorities, I need to invest my limited time and energy into core tasks."
+      - "From an efficiency perspective, there may be other more suitable candidates who can provide better help."
+      - "Considering my professional field and schedule, I believe seeking specialized help would be more effective for you."
+      - "Based on my commitment to work quality, I cannot provide satisfactory assistance while distracted."
+      - "After evaluating my current workload, I need to decline this request to ensure the fulfillment of existing commitments."
+    empathetic:
+      - "I know you must have come to me as a last resort, but my current situation might not be able to help. This makes me feel guilty."
+      - "Seeing you in difficulty makes me feel bad too, but my current situation really doesn't allow me to help."
+      - "I really want to share your burden, but I'm also overwhelmed right now. I'm afraid I'll do more harm than good."
+      - "Your trust touches me, but my current state might not be able to give you effective support."
+      - "I really want to say 'no problem' to you, but my actual situation right now prevents me from saying it."
+
+  other:
+    polite:
+      - "Thank you for your proposal, but I need to think about it and can't give you an answer right now."
+      - "I need to think about this more and can't give you a definite response right now."
+      - "Thank you for your understanding, but I'm not quite convenient right now."
+      - "I need some time to consider and can't agree right now."
+      - "I need to think carefully about this request and can't give you an answer right now."
+    humorous:
+      - "My decision-making system is upgrading and temporarily unable to process this request."
+      - "My yes/no coin is missing, so I can't make a decision."
+      - "My intuition took a day off today. I left my brain at home."
+      - "My crystal ball says 'we'll see.' It's not sure either."
+      - "My magic 8-ball shows 'cannot predict now.'"
+    direct:
+      - "No."
+      - "I refuse."
+      - "I disagree."
+      - "I don't accept."
+      - "No discussion."
+    professional:
+      - "Based on current considerations, I need more time to evaluate the feasibility of this proposal."
+      - "From the perspective of prudent decision-making, I need to give a response after fully understanding the situation."
+      - "Considering various factors, I don't think now is the best time to make a commitment."
+      - "Based on an attitude of responsibility to both parties, I need time for full consideration and evaluation."
+      - "After preliminary analysis, I believe I need further information to make an informed decision."
+    empathetic:
+      - "I can understand your expectations, but I can't give you a definite answer right now. I'm sorry about that."
+      - "Seeing you so expectant, I really want to agree immediately, but I need to be responsible for myself and need time to consider."
+      - "Your proposal touches me, but my current state might not be able to make the best decision."
+      - "I really want to give you a positive response, but I don't want to make a hasty decision. That wouldn't be fair to either of us."
+      - "I cherish your trust, but my current situation prevents me from giving you an immediate response."
+
+# 替代建议模板
+alternatives:
+  zh_cn:
+    work:
+      - "我可以推荐一位更合适的人选给您"
+      - "也许我们可以调整一下时间或范围"
+      - "如果紧急程度降低，下个月我可能可以帮忙"
+    social:
+      - "我们可以改天再约"
+      - "下次活动我一定参加"
+      - "我们可以找个安静的地方单独聚聚"
+    date:
+      - "我们可以先做朋友"
+      - "也许未来有机会"
+      - "我可以介绍其他单身朋友给您认识"
+    money:
+      - "我可以帮您寻找其他借款渠道"
+      - "也许我可以提供非金钱方面的帮助"
+      - "我可以帮您制定一个财务计划"
+    invitation:
+      - "我可以帮您宣传这个活动"
+      - "也许我可以提供远程支持"
+      - "下次活动我一定参加"
+    request:
+      - "我可以推荐专业人士给您"
+      - "也许我们可以分阶段处理"
+      - "我可以帮您寻找其他资源"
+    favor:
+      - "我可以教您如何自己完成"
+      - "也许我可以推荐其他人帮您"
+      - "等我有空了一定第一时间帮您"
+    other:
+      - "我们可以再讨论其他方案"
+      - "也许有其他的解决方式"
+      - "我可以帮您一起想办法"
+
+  zh_tw:
+    work:
+      - "我可以推薦一位更合適的人選給您"
+      - "也許我們可以調整一下時間或範圍"
+    social:
+      - "我們可以改天再約"
+      - "下次活動我一定參加"
+    date:
+      - "我們可以先做朋友"
+      - "也許未來有機會"
+    money:
+      - "我可以幫您尋找其他借款管道"
+      - "也許我可以提供非金錢方面的幫助"
+    invitation:
+      - "我可以幫您宣傳這個活動"
+      - "下次活動我一定參加"
+    request:
+      - "我可以推薦專業人士給您"
+      - "也許我們可以分階段處理"
+    favor:
+      - "我可以教您如何自己完成"
+      - "也許我可以推薦其他人幫您"
+    other:
+      - "我們可以再討論其他方案"
+      - "也許有其他的解決方式"
+
+  en:
+    work:
+      - "I can recommend someone more suitable for you"
+      - "Perhaps we can adjust the timing or scope"
+      - "If the urgency decreases, I might be able to help next month"
+    social:
+      - "We can reschedule for another day"
+      - "I'll definitely join next time"
+      - "We can find a quiet place to meet separately"
+    date:
+      - "We can be friends first"
+      - "Maybe there will be an opportunity in the future"
+      - "I can introduce you to other single friends"
+    money:
+      - "I can help you find other borrowing channels"
+      - "Maybe I can provide non-monetary assistance"
+      - "I can help you create a financial plan"
+    invitation:
+      - "I can help promote this event for you"
+      - "Maybe I can provide remote support"
+      - "I'll definitely participate next time"
+    request:
+      - "I can recommend a professional to you"
+      - "Perhaps we can handle this in stages"
+      - "I can help you find other resources"
+    favor:
+      - "I can teach you how to do it yourself"
+      - "Maybe I can recommend someone else to help you"
+      - "I'll help you first thing when I have time"
+    other:
+      - "We can discuss other solutions"
+      - "Maybe there's another way to resolve this"
+      - "I can help you brainstorm ideas"
+
+# 使用建议
+tips:
+  zh_cn:
+    polite: "使用礼貌语气时，保持真诚和尊重，让对方感受到你的歉意和重视。"
+    humorous: "幽默语气适合关系较好的朋友，但要注意场合和对方的接受程度。"
+    direct: "直接语气适用于紧急情况或需要明确表态的场景，但要注意措辞不要过于生硬。"
+    professional: "专业语气适合职场环境，保持理性和客观，给出合理的解释。"
+    empathetic: "同理心语气适合需要表达理解和关怀的场景，让对方感受到你的体贴。"
+
+  zh_tw:
+    polite: "使用禮貌語氣時，保持真誠和尊重，讓對方感受到你的歉意和重視。"
+    humorous: "幽默語氣適合關係較好的朋友，但要注意場合和對方的接受程度。"
+    direct: "直接語氣適用於緊急情況或需要明確表態的場景，但要注意措辭不要過於生硬。"
+    professional: "專業語氣適合職場環境，保持理性和客觀，給出合理的解釋。"
+    empathetic: "同理心語氣適合需要表達理解和關懷的場景，讓對方感受到你的體貼。"
+
+  en:
+    polite: "When using a polite tone, maintain sincerity and respect, letting the other person feel your apology and appreciation."
+    humorous: "A humorous tone is suitable for close friends, but pay attention to the occasion and the other person's receptiveness."
+    direct: "A direct tone is suitable for urgent situations or when a clear stance is needed, but be careful not to be too blunt."
+    professional: "A professional tone is suitable for workplace environments, maintaining rationality and objectivity while providing reasonable explanations."
+    empathetic: "An empathetic tone is suitable for situations requiring understanding and care, letting the other person feel your thoughtfulness."
